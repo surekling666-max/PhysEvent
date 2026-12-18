@@ -47,7 +47,6 @@ Single-frame image-to-video (I2V) results reported in the paper on **Physics-IQ 
 | Wan2.1-I2V-14B (Base) | 33.0 ± 3.7 | 0.4436 |
 | **PhysEvent (Wan2.1-14B)** | **43.0 ± 1.4** | **0.6252** |
 | Cosmos 3 Nano 16B (Base) | 43.4 ± 0.9 | 0.7228 |
-| StrucPhysVideo-TI2V | 45.5 ± 0.4 | — |
 | **PhysEvent (Cosmos 3 Nano 16B)** | **49.6 ± 0.6** | **0.8157** |
 
 ---
@@ -198,12 +197,4 @@ If you find **PhysEvent** useful in your research, please consider citing our pa
 }
 ```
 
----
 
-## License & Acknowledgements
-
-- Original **PhysEvent** code (`physevent/`, `scripts/`, `configs/`, `docs/`) is released under the [Apache License 2.0](LICENSE).
-- Bundled third-party components under `third_party/` remain subject to their respective upstream licenses and copyright notices:
-  - `third_party/wan/`: Copyright Alibaba Wan Team Authors (Apache-2.0).
-  - `third_party/cosmos_framework/`: Copyright NVIDIA CORPORATION & AFFILIATES (NVIDIA Open Model License / `OpenMDW-1.1`).
-- Please ensure you comply with the respective model and dataset licenses when downloading pretrained weights ([Wan2.1](https://github.com/Wan-Video/Wan2.2), [NVIDIA Cosmos 3](https://arxiv.org/abs/2606.02800)) and benchmarks ([Physics-IQ Verified](https://github.com/google-deepmind/physics-IQ-benchmark), Morpheus).
