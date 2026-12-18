@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS & Editor
+.DS_Store
+._*
+.vscode/
+.idea/
+*.swp
+
+# Training outputs, checkpoints, logs, and media
+outputs/
+logs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.mp4
+*.jsonl
+*.log

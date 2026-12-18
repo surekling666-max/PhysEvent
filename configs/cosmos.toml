@@ -1,0 +1,44 @@
+# Local paths are placeholders; no training assets are distributed.
+output = "outputs/cosmos_event_opd"
+
+[model]
+# Cosmos native DCP directories containing .metadata (or model/.metadata).
+student = "/path/to/Cosmos3-Nano-Base"
+teacher = "/path/to/Cosmos3-Nano-Keyframe-SFT"
+vae = "/path/to/Wan2.2_VAE.pth"
+text_tokenizer = "/path/to/Qwen3-VL-8B-Instruct-tokenizer"
+trainable_keys = ["moe_gen", "time_embedder", "vae2llm", "llm2vae"]
+
+[data]
+root = "/path/to/videos"
+manifest = "/path/to/train_windows.jsonl"
+num_frames = 49
+height = 720
+width = 1280
+fps = 16
+seed = 42
+io_attempts = 8
+shot_cut_threshold = 40.0
+
+[training]
+# One clip per rank per optimizer update, no gradient accumulation.
+max_iter = 100
+save_every = 25
+seed = 42
+rollout_steps = 10
+shift = 5.0
+guidance = 4.5
+lr = 0.00002
+betas = [0.9, 0.95]
+eps = 0.000001
+weight_decay = 0.0
+grad_clip = 0.1
+lr_cycle = 300
+warmup = 1
+
+[inference]
+num_frames = 121
+fps = 24.0
+steps = 35
+shift = 10.0
+guidance = 6.0
