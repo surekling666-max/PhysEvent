@@ -9,7 +9,7 @@
 <sup>\*</sup> Work done during internship at Team Matrix. &nbsp;&nbsp; <sup>†</sup> Corresponding authors.
 
 <!-- Update the arXiv link once your arXiv ID is announced -->
-[![arXiv](https://img.shields.io/badge/arXiv-Coming%20Soon-b31b1b.svg)](https://arxiv.org)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.30109-b31b1b.svg)](https://arxiv.org/abs/2612.30109)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10-3776AB.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.10.0-EE4C2C.svg)](https://pytorch.org/)
