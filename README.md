@@ -192,7 +192,7 @@ If you find **PhysEvent** useful in your research, please consider citing our pa
 @article{zhang2026physevent,
   title={PhysEvent: Learning Physical Dynamics from Privileged Event Observations},
   author={Zhang, Shuo and Zhang, Tianlin and Zhao, Guiqin and Hu, Hengtong and Liu, Biyang and Huang, Jianxin and Qian, Yifei and Yang, Fengxiang and Cai, Yang and Liang, Kongming and Ma, Zhanyu},
-  journal={arXiv preprint arXiv:2612.XXXXX},
+  journal={arXiv preprint arXiv:2612.30109},
   year={2026}
 }
 ```
