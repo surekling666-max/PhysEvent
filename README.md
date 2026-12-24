@@ -33,49 +33,10 @@ This repository provides the official **event-conditioned on-policy distillation
 <img src="assets/framework.png" width="95%" alt="PhysEvent Training Framework"/>
 </div>
 
-> **Release Scope:** Model weights, training videos, event annotations, tokenizer assets, and benchmark outputs are not bundled in this repository. All paths in `configs/` are placeholders to replace with your local assets. **Teacher SFT training is not included in this OPD release.**
 
 ---
 
-## Main Results
 
-Single-frame image-to-video (I2V) results reported in the paper on **Physics-IQ Verified** and **Morpheus**:
-
-| Model | Physics-IQ Verified ↑ | Morpheus ↑ |
-|---|---:|---:|
-| CogVideoX-5B | 31.8 ± 1.5 | 0.3208 |
-| Wan2.1-I2V-14B (Base) | 33.0 ± 3.7 | 0.4436 |
-| **PhysEvent (Wan2.1-14B)** | **43.0 ± 1.4** | **0.6252** |
-| Cosmos 3 Nano 16B (Base) | 43.4 ± 0.9 | 0.7228 |
-| **PhysEvent (Cosmos 3 Nano 16B)** | **49.6 ± 0.6** | **0.8157** |
-
----
-
-## Repository Structure
-
-```text
-.
-├── physevent/
-│   ├── common/          # transition loss, state sampling, video data, local checkpoints
-│   ├── wan/             # native Wan/VACE condition adapters, training and inference
-│   └── cosmos/          # native Cosmos condition adapters, training and inference
-├── third_party/         # required native Wan and Cosmos model source & structural configs
-├── configs/             # local training and inference recipes (wan.toml, cosmos.toml)
-├── scripts/
-│   ├── train_wan.sh     # torchrun training entry point for Wan2.1-I2V-14B
-│   ├── train_cosmos.sh  # torchrun training entry point for Cosmos 3 Nano
-│   ├── infer_wan.sh     # I2V inference entry point for Wan2.1-I2V-14B
-│   ├── infer_cosmos.sh  # I2V inference entry point for Cosmos 3 Nano
-│   ├── prepare_manifest.py   # event-to-window mapping and data validation
-│   └── check_environment.py  # dependency and local-path checks
-├── docs/
-│   ├── DATA.md          # local manifest and event-frame schema
-│   ├── METHOD.md        # algorithm and implementation map
-│   └── ENVIRONMENT.md   # kernel requirements and runtime environment
-└── requirements.txt
-```
-
----
 
 ## Installation & Environment
 
